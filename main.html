@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Ano Kaya?</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="thought-card">
+            <h1 class="thought-title text-center mb-3">Ano kaya</h1>
+            <p class="thought-sub text-center">ang thought process ng mga taong<span> ?</span></p>
+            <div class="thought-input-group d-flex align-items-stretch">
+                <input type="text" class="form-control" id="thoughtInput" placeholder="Enter your thoughts here..." autofocus></input>
+                <button class="btn-arrow-up" id="submitBtn" type="button">
+                    <i class="bi bi-arrow-up"></i>
+                    <span class="btn-label">Submit</span>
+                </button>
+            </div>
+        </div>
+        <div class="posts-container mt-4" id="postsContainer">
+            <div class="posts-header">
+                <i class="bi bi-chat-dots-fill"></i>
+                <h5>Other thoughts</h5>
+                <span class="badge" id="postCountBadge">N/A</span>
+            </div>
+
+            <div class="postList">
+                <div class="post-item">
+                    <div class="post-avatar" style="background:#dbeafe;">
+                        <img src="avatar_placeholder.jpg" width="42" height="42" alt="IMG">
+                    </div>
+                    <div class="post-body">
+                        <div class="post-user">
+                            <span>Name</span>
+                            <small>email@email.com</small>
+                        </div>
+                        <p class="post-text">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt mollitia vitae numquam sit, autem rerum quaerat dolores impedit natus veritatis quis delectus, tempore iusto aut voluptatum a voluptates voluptate quisquam.</p>
+                        <div class="post-time mt-2">
+                            <i class="bi bi-clock">HOURS</i>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    </body>
+</html>
